@@ -1,6 +1,6 @@
 # claude-cpu-guard
 
-> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
 
 Claude Code uses React/Ink for its terminal UI. Sometimes the render loop gets stuck and burns CPU even when idle. This plugin detects it and kills the stuck process automatically.
 
